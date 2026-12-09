@@ -109,7 +109,7 @@ Os gráficos, o card e o calendário são desenhados em canvas, e o GIF animado 
 
 ## Licença
 
-MIT — usa, modifica e distribui à vontade.
+MIT — usa, modifica e distribui à vontade. O texto completo está em [LICENSE](LICENSE).
 
 ---
 
